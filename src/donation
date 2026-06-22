@@ -1,0 +1,41 @@
+{
+    "timestamp":"2026-06-03T22:02:07.318Z",
+    "id":"alert-text-wrap",
+    "imageWrap":{
+        "classes":"animated bounceIn",
+        "styles":{
+            "display":"table",
+            "visibility":"visible",
+            "opacity":"0.58716",
+            "animationName":"bounceIn",
+            "backgroundImage":"none",
+            "fontFamily":"sans-serif",
+            "color":"rgb(0, 0, 0)"
+            },
+        "media":{
+            "images":[],
+            "videos":[{"src":"https://cdn.streamlabs.com/users/2924318/library/WOOOOO.webm"}],
+            "audio":[]
+            }
+        },
+    "textWrap":{
+        "classes":"hidden",
+        "styles":{
+            "display":"table",
+            "visibility":"visible",
+            "opacity":"0",
+            "animationName":"none",
+            "backgroundImage":"none",
+            "fontFamily":"sans-serif",
+            "color":"rgb(0, 0, 0)"
+            },
+        "text":"@alejugger nos dejó plata MX$50 | abrazos desde México,llegue a 750 ELO tras subir desde 400, me da mucha esperanza verte y saber sin importar que manco o pelón sea algun dia sere2000.",
+        "tokens":{
+            "name":"@alejugger",
+            "amount":"MX$50"
+            },
+        "subtype":"donation",
+        "message":"abrazos desde México,llegue a 750 ELO tras subir desde 400, me da mucha esperanza verte y saber sin importar que manco o pelón sea algun dia sere2000."
+        },
+    "audioUrl":"https://cdn.streamlabs.com/users/2924318/library/holy.mp3"
+}
